@@ -2,12 +2,7 @@
 
 Projet réalisé dans le cadre du cours **Librairie et Framework Front end**
 Master **MICDA 2025-2026** — Enseignant : Dr Abdourahmane BALDÉ
-
-## Auteur
-
-- **Nom** : Momar GAYE
-- **Email** : [momar.gaye@unchk.edu.sn](mailto:momar.gaye@unchk.edu.sn)
-- **Formation** : Master MICDA 2025-2026
+- **Formation** :Balla Faye Master MICDA 2025-2026
 
 ## Objectif
 
